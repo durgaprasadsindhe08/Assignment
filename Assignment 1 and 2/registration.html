@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      body{
+        margin:0px ;
+        padding: 0px;
+      }
+          .Registration{
+          background-color:white;
+            width:400px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0px 0px 4px ;
+       }
+       .Registration h1{
+        text-align: center;
+       }
+       input[type="text"],input[type="email"],input[type="password"]{
+        padding:8px;
+        width: 100%;
+          box-sizing: border-box;
+          border-radius: 14px;
+          margin: 10px 0px;
+       }
+       input[type="radio"]{
+        margin: 10px 0px;
+       }
+      select{
+        width: 150px;
+        padding: 3px;
+        margin: 10px;
+        border-radius: 10px;
+      }
+     button{
+        width:100%;
+        margin: 10px 0px;
+        padding: 10px;
+        border-radius: 14px;
+        background-color: black;
+       color:white;
+      }
+    </style>
+</head>
+<body>
+        <div class="Registration">
+        <h1>Registration!!</h1>
+          <form >
+          <label for="Username">Username</label>
+          <br>
+          <input type="text" name="Username" id="Username" maxlength="50"
+           minlength="3" placeholder="Enter Your Name"  autofocus>
+          <br>
+          <label for="Email">Email</label>
+          <br>
+          <input type="text" name="Email" id="Email" 
+          placeholder="Enter Your Email" required >
+          <br>
+           <label for="password">password</label>
+          <br>
+          <input type="password" name="password" id="password" 
+          placeholder="Enter Your Password" required >
+          <br>
+          
+           <label for="Male">Male</label>
+           <input type="radio" name="Gender" value="Male" id="Male" >
+           <br>
+             <label for="Female">Female</label>
+           <input type="radio" name="Gender" value="female" id="Female">
+      
+        <br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        </form>
+  
+      </div>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <style>
+      body{
+        margin:0px;
+        padding:0px;
+
+      }
+         .login{
+          background-color:white;
+            width:400px;
+            margin: 10px auto;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0px 0px 4px ;
+       }
+       .login h1{
+        text-align: center;
+       }
+       input[type="text"],input[type="email"]{
+        padding:8px;
+        width: 100%;
+          box-sizing: border-box;
+          border-radius: 14px;
+          margin: 10px 0px;
+       }
+       input[type="radio"]{
+        margin: 10px 0px;
+       }
+      select{
+        width: 150px;
+        padding: 3px;
+        margin: 10px;
+        border-radius: 10px;
+      }
+      input[type="submit"]{
+        width:100%;
+        margin: 10px 0px;
+        padding: 10px;
+        border-radius: 14px;
+        background-color: black;
+       color:white;
+      }
+    </style>
+</head>
+<body>
+      <div class="login">
+        <h1>Login!!</h1>
+          <form >
+          <label for="Username">Username</label>
+          <br>
+          <input type="text" name="Username" id="Username" maxlength="50"
+           minlength="3" placeholder="Enter Your Name" >
+          <br>
+          <label for="email">Email</label>
+          <br>
+          <input type="email" name="email" placeholder="Enter Your Email">
+           <br>
+           <label for="Male">Male</label>
+           <input type="radio" name="Gender" value="Male" id="Male">
+           <br>
+             <label for="Female">Female</label>
+           <input type="radio" name="Gender" value="female" id="Female">
+        <br>
+        <label for="Age">Age</label>
+        <select name="Age" id="Age">
+            <option value="18-24">18-24</option>
+            <option value="25-34">25-34</option>
+            <option value="35-44">35-44</option>
+        </select>
+        <br>
+         <input type="checkbox" name="newsletter" value="yes" id="checkbox">
+         <label for="checkbox">   Subscribe to our newsletter</label>
+              <input type="submit">
+        </form>
+      </div>
+</body>
+</html>
